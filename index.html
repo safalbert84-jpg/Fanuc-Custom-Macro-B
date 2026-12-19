@@ -2,7 +2,15 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1017">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Macro B">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgMTgwIj4KICA8cmVjdCB3aWR0aD0iMTgwIiBoZWlnaHQ9IjE4MCIgZmlsbD0iIzBiMTAxNyIvPgogIDxyZWN0IHg9IjEyIiB5PSIxMiIgd2lkdGg9IjE1NiIgaGVpZ2h0PSIxNTYiIHJ4PSIzNCIgZmlsbD0iIzBlMTUyMCIgc3Ryb2tlPSIjMWYyYTNhIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8dGV4dCB4PSI5MCIgeT0iMTE2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMTA2IiBmaWxsPSIjMzhiZGY4Ij4jPC90ZXh0PgogIDx0ZXh0IHg9IjkwIiB5PSIxNTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNSIgbGV0dGVyLXNwYWNpbmc9IjIiIGZpbGw9IiM3YjhjYTMiPk1BQ1JPIEI8L3RleHQ+Cjwvc3ZnPg==">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
 <title>FANUC Custom Macro B — редактор с подсказками</title>
 <style>
 :root{
@@ -114,7 +122,7 @@ main{flex:1;display:flex;min-height:0}
 }
 .tab:hover{background:#16212f;color:#fff}
 .tab.active{background:#17263a;color:var(--accent);border-color:#20334d}
-.tab-body{flex:1;overflow:auto;padding:12px 14px 40px}
+.tab-body{flex:1;overflow:auto;overflow-x:hidden;padding:12px 14px 40px}
 .pane{display:none}
 .pane.active{display:block}
 .pane h3{
@@ -151,7 +159,7 @@ table.tbl tr:hover td{background:#0f1a26}
 .errlist li b{color:#fff;font-weight:600}
 
 .templ{
-  display:block;width:100%;text-align:left;
+  display:block;width:100%;text-align:left;white-space:normal;
   background:#0d1722;border:1px solid #1a2634;border-radius:7px;
   padding:10px 12px;margin:6px 0;cursor:pointer;transition:.12s;
   font-family:inherit;color:var(--text);
@@ -159,7 +167,7 @@ table.tbl tr:hover td{background:#0f1a26}
 .templ:hover{background:#16212f;border-color:var(--accent2)}
 .templ:active{transform:translateY(1px)}
 .templ .t-name{display:block;font-size:13px;font-weight:600;color:#fff;margin-bottom:3px}
-.templ .t-desc{display:block;font-size:11.5px;color:var(--muted);line-height:1.4}
+.templ .t-desc{display:block;font-size:11.5px;color:var(--muted);line-height:1.4;white-space:normal}
 
 @media (max-width:960px){
   .help{position:absolute;right:0;top:0;bottom:0;z-index:20;box-shadow:-10px 0 30px rgba(0,0,0,.5)}
@@ -169,6 +177,76 @@ table.tbl tr:hover td{background:#0f1a26}
 ::-webkit-scrollbar-track{background:transparent}
 ::-webkit-scrollbar-thumb{background:#22303f;border-radius:6px;border:2px solid var(--bg)}
 ::-webkit-scrollbar-thumb:hover{background:#2e4157}
+
+/* ===== iPhone / PWA ===== */
+.help-top{display:none}
+.mnav{display:none}
+.modal{position:fixed;inset:0;z-index:300;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.6)}
+.modal.open{display:flex}
+.modal-box{width:100%;max-width:420px;background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:14px}
+.modal-box h4{margin:0 0 8px;font-size:14px;color:#fff}
+.modal-box label{display:block;font-size:11.5px;color:var(--muted);margin:10px 0 4px}
+.modal-box input{width:100%;font:inherit;font-size:16px;padding:9px 10px;border-radius:8px;background:var(--panel2);border:1px solid var(--border);color:var(--text);outline:none}
+.modal-box input:focus{border-color:var(--accent2)}
+.modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:14px}
+.mine-actions{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.mine-actions button{flex:1 1 auto}
+#mineSearch,#templFilter{width:100%;font:inherit;font-size:13px;padding:8px 10px;border-radius:6px;background:var(--panel2);border:1px solid var(--border);color:var(--text);outline:none;margin:0 0 8px}
+#mineSearch:focus,#templFilter:focus{border-color:var(--accent2)}
+.mine-item{background:#0d1722;border:1px solid #1a2634;border-radius:8px;padding:10px 12px;margin:8px 0}
+.mine-item .mi-name{font-size:13px;font-weight:600;color:#fff}
+.mine-item .mi-desc{font-size:11.5px;color:var(--muted);margin-top:2px;line-height:1.4}
+.mine-item .mi-meta{font-size:10.5px;color:#4f6379;margin-top:3px}
+.mine-item .mi-btns{display:flex;gap:6px;margin-top:9px;flex-wrap:wrap}
+.mine-item .mi-btns button{font-size:11.5px;padding:6px 10px}
+.mine-empty{font-size:12px;color:var(--muted);padding:10px 0}
+.t-cat{font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin:14px 0 3px;padding-bottom:3px;border-bottom:1px solid var(--border)}
+.t-cat:first-child{margin-top:0}
+.toastmsg{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#17263a;border:1px solid #20334d;color:var(--text);font-size:12.5px;padding:8px 14px;border-radius:8px;z-index:400;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw;text-align:center}
+.toastmsg.show{opacity:1}
+
+@media (max-width: 960px) and (max-height: 500px){
+  .brand{display:none}
+  header{padding-top:calc(4px + env(safe-area-inset-top))}
+  .mnav button{min-height:38px}
+  .status{display:none}
+}
+@media (max-width: 960px){
+  .app{height:100dvh}
+  body{-webkit-text-size-adjust:100%}
+  header{flex-wrap:wrap;padding:6px 10px;padding-top:calc(6px + env(safe-area-inset-top));gap:6px}
+  .brand{display:none}
+  .brand small{display:none}
+  .tools{flex:1 1 100%;flex-wrap:wrap;overflow:visible;margin-left:0;gap:6px}
+  .tools > *{flex:none}
+  .tools button{min-height:36px;padding:5px 9px;font-size:11.5px;touch-action:manipulation}
+  .tools input[type=text]{font-size:16px;height:36px;width:80px;flex:none}
+  /* Проверка и Справка есть в нижней навигации — в шапке не дублируем */
+  #btnCheck,#btnHelp{display:none}
+  #ta,#hl{font-size:16px;line-height:24px;padding:10px 12px}
+  .gutter{font-size:16px;line-height:24px;padding:10px 8px 10px 0;width:42px}
+  .help{position:fixed;left:0;right:0;top:0;bottom:0;width:auto;z-index:200;background:var(--panel)}
+  .help-top{display:flex;align-items:center;justify-content:space-between;padding:calc(6px + env(safe-area-inset-top)) 10px 6px;border-bottom:1px solid var(--border);background:#0b1220}
+  .help-top span{font-size:11px;color:var(--muted);letter-spacing:.6px}
+  .help-top button{min-height:36px;padding:6px 14px;font-size:12.5px}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:6px 8px;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:none;font-size:12.5px;padding:8px 12px;min-height:38px;white-space:nowrap}
+  .tab-body{padding:12px 14px calc(60px + env(safe-area-inset-bottom))}
+  .templ{min-height:56px;padding:12px}
+  .templ .t-name{font-size:14px}
+  .templ .t-desc{font-size:12.5px}
+  .snipbtn{min-height:44px;font-size:13px;padding:10px 12px}
+  .mnav{display:flex;gap:6px;padding:6px 8px calc(6px + env(safe-area-inset-bottom));background:var(--panel);border-top:1px solid var(--border)}
+  .mnav button{flex:1;min-height:44px;font-size:11.5px;padding:4px 2px;touch-action:manipulation}
+  .mnav button.active{background:#17263a;color:var(--accent);border-color:#20334d}
+  .report{left:8px;right:8px;bottom:8px;max-height:56%}
+  .toastmsg{bottom:calc(74px + env(safe-area-inset-bottom));font-size:12px}
+  .status{flex-wrap:wrap;row-gap:2px;padding:4px 10px;font-size:11px}
+  .status .sp{display:none}
+  #mineSearch,#templFilter{font-size:16px}
+  .modal-box input{font-size:16px}
+}
 </style>
 </head>
 <body>
@@ -179,11 +257,11 @@ table.tbl tr:hover td{background:#0f1a26}
     </div>
     <div class="tools">
       <input type="text" id="fname" value="O0001" spellcheck="false" title="Имя файла">
+      <button id="btnCheck">Проверка</button>
       <button id="btnDemo" class="demo">Пример</button>
       <button id="btnNc" class="primary">Скачать .NC</button>
       <button id="btnTxt">.TXT</button>
       <button id="btnOpen">Открыть</button>
-      <button id="btnCheck">Проверка</button>
       <button id="btnClear">Очистить</button>
       <label class="chk"><input type="checkbox" id="crlf"> CRLF</label>
       <button id="btnHelp">Справка</button>
@@ -215,12 +293,14 @@ table.tbl tr:hover td{background:#0f1a26}
     </section>
 
     <aside class="help" id="help">
+      <div class="help-top"><span>FANUC MACRO B</span><button id="helpClose" type="button">← Код</button></div>
       <div class="tabs">
         <button class="tab active" data-tab="vars">Переменные</button>
         <button class="tab" data-tab="func">Функции</button>
         <button class="tab" data-tab="flow">Циклы</button>
         <button class="tab" data-tab="g65">G65</button>
         <button class="tab" data-tab="templ">Шаблоны</button>
+        <button class="tab" data-tab="mine">Мои</button>
         <button class="tab" data-tab="snip">Вставки</button>
         <button class="tab" data-tab="err">Ошибки</button>
       </div>
@@ -280,7 +360,21 @@ END 1</pre>
 
         <div class="pane" id="pane-templ">
           <h3>Готовые макросы</h3>
+          <input type="search" id="templFilter" placeholder="Поиск: сверление, карман, резьба…" autocomplete="off">
           <div id="templList"></div>
+        </div>
+
+        <div class="pane" id="pane-mine">
+          <h3>Мои макросы</h3>
+          <div class="mine-actions">
+            <button class="primary" id="mineSaveBtn" type="button">＋ Сохранить текущий код</button>
+            <button id="mineExportBtn" type="button" title="Скачать все мои макросы в JSON">Экспорт</button>
+            <button id="mineImportBtn" type="button" title="Загрузить макросы из JSON">Импорт</button>
+            <input type="file" id="mineFile" accept=".json,application/json" hidden>
+          </div>
+          <input type="search" id="mineSearch" placeholder="Поиск по моим макросам…" autocomplete="off">
+          <div id="mineList"></div>
+          <p class="note">На iPhone: Safari → «Поделиться» → «На экран Домой». Макросы хранятся в памяти браузера: приложение с домашнего экрана может иметь отдельное хранилище — переносите макросы через «Экспорт» и «Импорт».</p>
         </div>
 
         <div class="pane" id="pane-snip">
@@ -305,6 +399,28 @@ END 1</pre>
       </div>
     </aside>
   </main>
+
+  <nav class="mnav" id="mnav" aria-label="Разделы">
+    <button type="button" data-mnav="code" class="active">Код</button>
+    <button type="button" data-mnav="templ">Шаблоны</button>
+    <button type="button" data-mnav="mine">Мои</button>
+    <button type="button" data-mnav="vars">Справка</button>
+    <button type="button" data-mnav="check">Проверка</button>
+  </nav>
+</div>
+
+<div class="modal" id="saveModal" role="dialog" aria-modal="true" aria-labelledby="saveModalTitle">
+  <div class="modal-box">
+    <h4 id="saveModalTitle">Сохранить макрос</h4>
+    <label for="saveName">Название</label>
+    <input type="text" id="saveName" placeholder="Например: Карман 80×60" autocomplete="off">
+    <label for="saveDesc">Описание (необязательно)</label>
+    <input type="text" id="saveDesc" placeholder="Для чего этот макрос" autocomplete="off">
+    <div class="modal-actions">
+      <button type="button" id="mineSaveCancel">Отмена</button>
+      <button type="button" class="primary" id="mineSaveOk">Сохранить</button>
+    </div>
+  </div>
 </div>
 
 <script>
@@ -359,46 +475,540 @@ M30
 `;
 
 const TEMPLATES = [
+  /* ---------- Сверление ---------- */
   {
+    cat: 'Сверление',
     name: 'Отверстия по сетке',
     desc: 'Сверление матрицы. A/B — старт, I/J — шаг, K/Q — кол-во.',
-    code: `O9010 (HOLE GRID)\n(A=#1 X START, B=#2 Y START)\n(I=#4 X PITCH, J=#5 Y PITCH)\n(K=#6 X COUNT, Q=#17 Y COUNT)\n(Z=#26 DEPTH, R=#18, F=#9)\n#10 = 0\nWHILE [#10 LT #6] DO 1\n  #11 = 0\n  WHILE [#11 LT #17] DO 2\n    G0 X[#1 + #10 * #4] Y[#2 + #11 * #5]\n    G81 Z#26 R#18 F#9\n    #11 = #11 + 1\n  END 2\n  #10 = #10 + 1\nEND 1\nG80\nM99`
+    code: `O9010 (HOLE GRID)
+(A=#1 X START, B=#2 Y START)
+(I=#4 X PITCH, J=#5 Y PITCH)
+(K=#6 X COUNT, Q=#17 Y COUNT)
+(Z=#26 DEPTH, R=#18, F=#9)
+#10 = 0
+WHILE [#10 LT #6] DO 1
+  #11 = 0
+  WHILE [#11 LT #17] DO 2
+    G0 X[#1 + #10 * #4] Y[#2 + #11 * #5]
+    G81 Z#26 R#18 F#9
+    #11 = #11 + 1
+  END 2
+  #10 = #10 + 1
+END 1
+G80
+M99`
   },
   {
+    cat: 'Сверление',
     name: 'Линия отверстий',
     desc: 'Сверление вдоль отрезка. A/B — старт, I/J — шаг, K — кол-во.',
-    code: `O9011 (HOLE LINE)\n(A=#1 X START, B=#2 Y START)\n(I=#4 X PITCH, J=#5 Y PITCH)\n(K=#6 COUNT, Z=#26, R=#18, F=#9)\n#10 = 0\nWHILE [#10 LT #6] DO 1\n  G0 X[#1 + #10 * #4] Y[#2 + #10 * #5]\n  G81 Z#26 R#18 F#9\n  #10 = #10 + 1\nEND 1\nG80\nM99`
+    code: `O9011 (HOLE LINE)
+(A=#1 X START, B=#2 Y START)
+(I=#4 X PITCH, J=#5 Y PITCH)
+(K=#6 COUNT, Z=#26, R=#18, F=#9)
+#10 = 0
+WHILE [#10 LT #6] DO 1
+  G0 X[#1 + #10 * #4] Y[#2 + #10 * #5]
+  G81 Z#26 R#18 F#9
+  #10 = #10 + 1
+END 1
+G80
+M99`
   },
   {
+    cat: 'Сверление',
     name: 'Отверстия по окружности',
     desc: 'Равномерно по кругу. A — радиус, B — кол-во, C — угол.',
-    code: `O9012 (BOLT HOLE CIRCLE)\n(A=#1 RADIUS, B=#2 COUNT, C=#3 START ANGLE)\n(Z=#26, R=#18, F=#9)\n#10 = 0\nWHILE [#10 LT #2] DO 1\n  #11 = #3 + 360.0 * #10 / #2\n  G0 X[#1 * COS[#11]] Y[#1 * SIN[#11]]\n  G81 Z#26 R#18 F#9\n  #10 = #10 + 1\nEND 1\nG80\nM99`
+    code: `O9012 (BOLT HOLE CIRCLE)
+(A=#1 RADIUS, B=#2 COUNT, C=#3 START ANGLE)
+(Z=#26, R=#18, F=#9)
+#10 = 0
+WHILE [#10 LT #2] DO 1
+  #11 = #3 + 360.0 * #10 / #2
+  G0 X[#1 * COS[#11]] Y[#1 * SIN[#11]]
+  G81 Z#26 R#18 F#9
+  #10 = #10 + 1
+END 1
+G80
+M99`
   },
+
+  /* ---------- Фрезеровка ---------- */
   {
+    cat: 'Фрезеровка',
     name: 'Спиральная расточка',
     desc: 'Фреза по спирали. A — диаметр, B — глубина, D — фреза.',
-    code: `O9013 (HELICAL BORE)\n(A=#1 BORE DIA, B=#2 DEPTH)\n(D=#7 CUTTER DIA, E=#8 PITCH)\n(F=#9 FEED, R=#18 SAFE Z)\n#4 = [#1 - #7] / 2\n#5 = FUP[#2 / #8]\n#10 = 0\nG0 Z#18\nG0 X#4 Y0\nG1 Z0 F#9\nWHILE [#10 LT #5] DO 1\n  #10 = #10 + 1\n  G3 X#4 Y0 I[-#4] J0 Z[-#10 * #8] F#9\nEND 1\nG0 Z#18\nM99`
+    code: `O9013 (HELICAL BORE)
+(A=#1 BORE DIA, B=#2 DEPTH)
+(D=#7 CUTTER DIA, E=#8 PITCH)
+(F=#9 FEED, R=#18 SAFE Z)
+#4 = [#1 - #7] / 2
+#5 = FUP[#2 / #8]
+#10 = 0
+G0 Z#18
+G0 X#4 Y0
+G1 Z0 F#9
+WHILE [#10 LT #5] DO 1
+  #10 = #10 + 1
+  G3 X#4 Y0 I[-#4] J0 Z[-#10 * #8] F#9
+END 1
+G0 Z#18
+M99`
+  },
+  {
+    cat: 'Фрезеровка',
+    name: 'Карман растром',
+    desc: 'Черновой карман X0Y0 по центру. A/B — размер, C — глубина, D — фреза, E — шаг, Q — слой, F, R.',
+    code: `O9014 (RASTER POCKET - X0 Y0 AT CENTER)
+(A=#1 SIZE X, B=#2 SIZE Y, C=#3 DEPTH)
+(D=#7 CUTTER DIA, E=#8 STEPOVER, Q=#17 DEPTH PER PASS)
+(F=#9 FEED, R=#18 SAFE Z)
+#10 = [#1 - #7] / 2
+#11 = [#2 - #7] / 2
+IF [#10 LE 0] GOTO 999
+IF [#11 LE 0] GOTO 999
+IF [#8 LE 0] GOTO 999
+IF [#17 LE 0] GOTO 999
+#12 = FUP[[#2 - #7] / #8]
+#13 = [#2 - #7] / #12
+#16 = 0
+G0 Z#18
+WHILE [#16 LT #3] DO 1
+  #16 = #16 + #17
+  IF [#16 GT #3] THEN #16 = #3
+  #14 = 0
+  WHILE [#14 LT #12] DO 2
+    #15 = -#11 + #14 * #13
+    G0 X-#10 Y#15
+    G1 Z[-#16] F#9
+    G1 X#10 F#9
+    G0 Z#18
+    #14 = #14 + 1
+  END 2
+END 1
+G0 Z#18
+M99
+N999
+#3000 = 1 (POCKET SIZE OR DEPTH ERROR)`
+  },
+  {
+    cat: 'Фрезеровка',
+    name: 'Плоскость зигзагом',
+    desc: 'Чистовая проходка по плоскости. A — длина X, B — ширина Y, C — глубина, D — фреза, E — шаг, F, R.',
+    code: `O9015 (FACE MILL - ZIGZAG)
+(A=#1 X LENGTH, B=#2 Y WIDTH, C=#3 DEPTH)
+(D=#7 CUTTER DIA, E=#8 STEPOVER)
+(F=#9 FEED, R=#18 SAFE Z)
+IF [#8 LE 0] GOTO 999
+#10 = FUP[#2 / #8]
+IF [#10 LT 1] THEN #10 = 1
+#11 = #2 / #10
+#12 = 0
+G0 Z#18
+WHILE [#12 LT #10] DO 1
+  #13 = #12 * #11
+  G0 X0 Y#13
+  G1 Z[-#3] F#9
+  G1 X#1 F#9
+  G0 Z#18
+  #12 = #12 + 1
+END 1
+G0 Z#18
+M99
+N999
+#3000 = 1 (STEPOVER ERROR)`
+  },
+  {
+    cat: 'Фрезеровка',
+    name: 'Контур прямоугольника',
+    desc: 'Обход снаружи без коррекции. A — длина X, B — ширина Y, C — глубина, D — фреза, F, R. X0Y0 — центр.',
+    code: `O9016 (RECTANGLE CONTOUR OUTSIDE)
+(A=#1 X SIZE, B=#2 Y SIZE, C=#3 DEPTH)
+(D=#7 CUTTER DIA, F=#9 FEED, R=#18 SAFE Z)
+(WORK ZERO AT CENTER OF RECTANGLE)
+#10 = #1 / 2 + #7 / 2
+#11 = #2 / 2 + #7 / 2
+G0 Z#18
+G0 X-#10 Y-#11
+G1 Z[-#3] F#9
+G1 X#10 F#9
+G1 Y#11
+G1 X-#10
+G1 Y-#11
+G0 Z#18
+M99`
+  },
+
+  /* ---------- Резьба ---------- */
+  {
+    cat: 'Резьба',
+    name: 'Резьба метчиком G84',
+    desc: 'Жёсткое нарезание. S — обороты (#19), Z — глубина (#26), R — выход (#18), F — подача (#9) = S × шаг.',
+    code: `O9017 (TAPPING - G84)
+(S=#19 RPM, Z=#26 DEPTH, R=#18)
+(F=#9 FEED = RPM * PITCH)
+G0 Z#18
+M29 S#19
+G98 G84 Z#26 R#18 F#9
+G80
+G0 Z#18
+M99`
+  },
+
+  /* ---------- Сервис ---------- */
+  {
+    cat: 'Сервис',
+    name: 'Счётчик деталей',
+    desc: 'Считает в #500, после 100 деталей даёт сообщение и сбрасывает. Поменяйте 100 на нужное.',
+    code: `O9018 (PART COUNTER IN #500)
+#500 = #500 + 1
+IF [#500 LT 100] GOTO 99
+#500 = 0
+#3006 = 1 (100 PARTS - CHECK INSERT)
+N99
+M99`
+  },
+  {
+    cat: 'Сервис',
+    name: 'Прогрев шпинделя',
+    desc: 'Ступенчатый разгон до S (#19) по 500 об/мин, по 30 секунд. Полезно перед работой на холоде.',
+    code: `O9019 (SPINDLE WARM-UP)
+(S=#19 MAX RPM - 30 SEC PER STEP)
+#10 = 500
+WHILE [#10 LE #19] DO 1
+  S#10 M3
+  G4 X30.0
+  #10 = #10 + 500
+END 1
+M5
+M99`
+  },
+  {
+    cat: 'Сервис',
+    name: 'Сообщение оператору',
+    desc: 'Стоп с сообщением на экране через #3006. Удобно для контрольных точек программы.',
+    code: `O9020 (OPERATOR STOP WITH MESSAGE)
+#3006 = 1 (CHECK CLAMP - PRESS CYCLE START)
+M99`
+  },
+
+  /* ---------- Заготовка ---------- */
+  {
+    cat: 'Заготовка',
+    name: 'Шапка программы',
+    desc: 'Безопасный старт: отмена коррекций, возврат в G54, включение шпинделя и COOLANT, корректный финиш.',
+    code: `%
+O0001 (SAFE PROGRAM START)
+G21 G17 G40 G49 G80 G90
+G91 G28 Z0
+G90 G54
+G0 X0 Y0
+M3 S1000
+M8
+(MAIN CODE HERE)
+G0 Z100.0
+M5
+M9
+G91 G28 Z0
+G28 X0 Y0
+M30
+%`
   }
 ];
 
-// Инициализация списка шаблонов
+
+/* ---------- Шаблоны: категории и поиск ---------- */
+// Имя файла из первой строки программы: O9015 (...) -> O9015
+function nameFromCode(code) {
+  const m = String(code || '').match(/^\s*O(\d{1,8})\b/m);
+  return m ? 'O' + m[1] : null;
+}
 const templList = document.getElementById('templList');
-if (templList) {
-  TEMPLATES.forEach(function(t) {
-    const btn = document.createElement('button');
-    btn.className = 'templ';
-    btn.innerHTML = '<span class="t-name">' + t.name + '</span><span class="t-desc">' + t.desc + '</span>';
-    btn.addEventListener('click', function() {
-      if (ta.value.trim() && ta.value.trim() !== DEMO.trim() && !confirm('Заменить текущий код шаблоном?')) return;
-      ta.value = t.code;
+const templFilter = document.getElementById('templFilter');
+
+function renderTemplates() {
+  if (!templList) return;
+  const q = ((templFilter && templFilter.value) || '').trim().toLowerCase();
+  templList.innerHTML = '';
+  const cats = [];
+  TEMPLATES.forEach(function(t) { if (cats.indexOf(t.cat) < 0) cats.push(t.cat); });
+  let shown = 0;
+  cats.forEach(function(cat) {
+    const items = TEMPLATES.filter(function(t) {
+      if (t.cat !== cat) return false;
+      if (!q) return true;
+      return (t.name + ' ' + t.desc + ' ' + t.code).toLowerCase().indexOf(q) >= 0;
+    });
+    if (!items.length) return;
+    const head = document.createElement('div');
+    head.className = 't-cat';
+    head.textContent = cat;
+    templList.appendChild(head);
+    items.forEach(function(t) {
+      const btn = document.createElement('button');
+      btn.className = 'templ';
+      const nm = document.createElement('span');
+      nm.className = 't-name'; nm.textContent = t.name;
+      const ds = document.createElement('span');
+      ds.className = 't-desc'; ds.textContent = t.desc;
+      btn.appendChild(nm); btn.appendChild(ds);
+      btn.addEventListener('click', function() {
+        if (ta.value.trim() && ta.value.trim() !== DEMO.trim() && !confirm('Заменить текущий код шаблоном?')) return;
+        ta.value = t.code;
+        const tn = nameFromCode(t.code);
+        if (tn) fname.value = tn;
+        lastLineCount = -1;
+        render();
+        report.classList.remove('show');
+        ta.focus();
+        if (window.innerWidth <= 960) { helpPanel.classList.add('hidden'); setMnav('code'); }
+      });
+      templList.appendChild(btn);
+      shown++;
+    });
+  });
+  if (!shown) {
+    const e = document.createElement('div');
+    e.className = 'mine-empty';
+    e.textContent = 'Ничего не найдено. Попробуйте другое слово.';
+    templList.appendChild(e);
+  }
+}
+if (templFilter) templFilter.addEventListener('input', renderTemplates);
+
+/* ---------- Мои макросы ---------- */
+const LS_MINE = 'fanuc_macro_mine_v1';
+let mine = [];
+try {
+  mine = JSON.parse(localStorage.getItem(LS_MINE) || '[]');
+  if (!Array.isArray(mine)) mine = [];
+} catch (e) { mine = []; }
+
+const mineList = document.getElementById('mineList');
+const mineSearch = document.getElementById('mineSearch');
+const saveModal = document.getElementById('saveModal');
+const saveName = document.getElementById('saveName');
+const saveDesc = document.getElementById('saveDesc');
+const mineFile = document.getElementById('mineFile');
+
+function mineSave() {
+  try { localStorage.setItem(LS_MINE, JSON.stringify(mine)); return true; }
+  catch (e) { return false; }
+}
+
+let toastTimer = null;
+function flash(msg) {
+  let el = document.querySelector('.toastmsg');
+  if (!el) { el = document.createElement('div'); el.className = 'toastmsg'; document.body.appendChild(el); }
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function() { el.classList.remove('show'); }, 2400);
+}
+
+function renderMine() {
+  if (!mineList) return;
+  const q = ((mineSearch && mineSearch.value) || '').trim().toLowerCase();
+  mineList.innerHTML = '';
+  const items = mine.filter(function(m) {
+    if (!q) return true;
+    return ((m.name || '') + ' ' + (m.desc || '') + ' ' + (m.code || '')).toLowerCase().indexOf(q) >= 0;
+  });
+  if (!items.length) {
+    const e = document.createElement('div');
+    e.className = 'mine-empty';
+    e.textContent = mine.length ? 'Ничего не найдено.' : 'Пока пусто. Наберите код в редакторе и нажмите «Сохранить текущий код».';
+    mineList.appendChild(e);
+    return;
+  }
+  items.forEach(function(m) {
+    const item = document.createElement('div');
+    item.className = 'mine-item';
+    const nm = document.createElement('div');
+    nm.className = 'mi-name'; nm.textContent = m.name || 'Без названия';
+    item.appendChild(nm);
+    if (m.desc) {
+      const ds = document.createElement('div');
+      ds.className = 'mi-desc'; ds.textContent = m.desc;
+      item.appendChild(ds);
+    }
+    const meta = document.createElement('div');
+    meta.className = 'mi-meta';
+    const dt = m.saved ? new Date(m.saved).toLocaleDateString('ru-RU') + ' · ' : '';
+    meta.textContent = dt + (m.code || '').split('\n').length + ' строк';
+    item.appendChild(meta);
+
+    const btns = document.createElement('div');
+    btns.className = 'mi-btns';
+
+    const bLoad = document.createElement('button');
+    bLoad.type = 'button';
+    bLoad.textContent = 'Загрузить';
+    bLoad.addEventListener('click', function() {
+      if (ta.value.trim() && ta.value.trim() !== (m.code || '').trim() && !confirm('Заменить текущий код макросом «' + (m.name || '') + '»?')) return;
+      ta.value = m.code || '';
+      const mn = nameFromCode(m.code);
+      if (mn) fname.value = mn; else if (m.name) fname.value = m.name;
       lastLineCount = -1;
       render();
       report.classList.remove('show');
       ta.focus();
+      helpPanel.classList.add('hidden');
     });
-    templList.appendChild(btn);
+
+    const bRename = document.createElement('button');
+    bRename.type = 'button';
+    bRename.textContent = 'Переименовать';
+    bRename.addEventListener('click', function() {
+      const v = prompt('Новое название:', m.name || '');
+      if (v === null) return;
+      const t = v.trim();
+      if (!t) return;
+      m.name = t; m.saved = Date.now();
+      mineSave(); renderMine();
+    });
+
+    const bDel = document.createElement('button');
+    bDel.type = 'button';
+    bDel.textContent = 'Удалить';
+    bDel.addEventListener('click', function() {
+      if (!confirm('Удалить макрос «' + (m.name || '') + '»?')) return;
+      mine = mine.filter(function(x) { return x !== m; });
+      mineSave(); renderMine();
+    });
+
+    btns.appendChild(bLoad);
+    btns.appendChild(bRename);
+    btns.appendChild(bDel);
+    item.appendChild(btns);
+    mineList.appendChild(item);
   });
 }
+if (mineSearch) mineSearch.addEventListener('input', renderMine);
+
+function openSaveModal() {
+  if (!saveModal) return;
+  saveName.value = (fname.value || '').trim() || 'Мой макрос';
+  saveDesc.value = '';
+  saveModal.classList.add('open');
+  setTimeout(function() { try { saveName.focus(); saveName.select(); } catch (e) {} }, 60);
+}
+function closeSaveModal() { if (saveModal) saveModal.classList.remove('open'); }
+
+document.getElementById('mineSaveBtn').addEventListener('click', openSaveModal);
+document.getElementById('mineSaveCancel').addEventListener('click', closeSaveModal);
+saveModal.addEventListener('click', function(e) { if (e.target === saveModal) closeSaveModal(); });
+document.getElementById('mineSaveOk').addEventListener('click', function() {
+  const name = (saveName.value || '').trim();
+  if (!name) { saveName.focus(); return; }
+  const code = ta.value;
+  if (!code.trim()) { flash('Редактор пуст — нечего сохранять'); return; }
+  let ex = null;
+  for (let i = 0; i < mine.length; i++) {
+    if ((mine[i].name || '').toLowerCase() === name.toLowerCase()) { ex = mine[i]; break; }
+  }
+  if (ex) {
+    if (!confirm('Макрос «' + name + '» уже есть. Перезаписать?')) return;
+    ex.code = code; ex.desc = (saveDesc.value || '').trim(); ex.saved = Date.now();
+  } else {
+    mine.unshift({ id: Date.now() + '-' + Math.random().toString(36).slice(2, 7), name: name, desc: (saveDesc.value || '').trim(), code: code, saved: Date.now() });
+  }
+  if (!mineSave()) flash('Не удалось записать в память браузера — сделйте Экспорт');
+  renderMine();
+  closeSaveModal();
+  flash('Сохранено: ' + name);
+  const tab = document.querySelector('.tab[data-tab="mine"]');
+  if (tab) tab.click();
+});
+
+document.getElementById('mineExportBtn').addEventListener('click', function() {
+  if (!mine.length) { flash('Своих макросов пока нет'); return; }
+  const payload = JSON.stringify({ app: 'fanuc-macro-editor', v: 1, exported: new Date().toISOString(), macros: mine }, null, 2);
+  const blob = new Blob([payload], { type: 'application/json;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'fanuc-macros-' + new Date().toISOString().slice(0, 10) + '.json';
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  setTimeout(function() { URL.revokeObjectURL(url); }, 1500);
+});
+
+document.getElementById('mineImportBtn').addEventListener('click', function() { mineFile.click(); });
+if (mineFile) mineFile.addEventListener('change', function() {
+  const f = mineFile.files && mineFile.files[0];
+  if (!f) return;
+  const reader = new FileReader();
+  reader.onload = function() {
+    let data = null;
+    try { data = JSON.parse(String(reader.result)); } catch (e) { flash('Не JSON-файл'); return; }
+    const arr = Array.isArray(data) ? data : (data && Array.isArray(data.macros) ? data.macros : null);
+    if (!arr) { flash('В файле нет макросов'); return; }
+    let added = 0, rep = 0;
+    arr.forEach(function(x) {
+      if (!x || typeof x.code !== 'string') return;
+      const nm = String(x.name || 'Без названия');
+      let idx = -1;
+      for (let i = 0; i < mine.length; i++) {
+        if ((mine[i].name || '').toLowerCase() === nm.toLowerCase()) { idx = i; break; }
+      }
+      const obj = {
+        id: x.id || (Date.now() + '-' + Math.random().toString(36).slice(2, 7)),
+        name: nm, desc: String(x.desc || ''), code: x.code, saved: x.saved || Date.now()
+      };
+      if (idx >= 0) { mine[idx] = obj; rep++; } else { mine.unshift(obj); added++; }
+    });
+    if (!added && !rep) { flash('Подходящих макросов не найдено'); return; }
+    mineSave(); renderMine();
+    flash('Импорт: добавлено ' + added + ', заменено ' + rep);
+  };
+  reader.readAsText(f, 'utf-8');
+  mineFile.value = '';
+});
+
+/* ---------- Мобильная навигация ---------- */
+const mnav = document.getElementById('mnav');
+function setMnav(name) {
+  if (!mnav) return;
+  Array.prototype.forEach.call(mnav.querySelectorAll('button'), function(b) {
+    b.classList.toggle('active', b.getAttribute('data-mnav') === name);
+  });
+}
+if (mnav) mnav.addEventListener('click', function(e) {
+  const b = e.target.closest ? e.target.closest('button[data-mnav]') : null;
+  if (!b) return;
+  const act = b.getAttribute('data-mnav');
+  if (act === 'check') {
+    setMnav('check');
+    runCheck();
+    return;
+  }
+  if (act === 'check') {
+    helpPanel.classList.add('hidden');
+    setMnav('check');
+    runCheck();
+    requestAnimationFrame(render);
+    return;
+  }
+  if (act === 'code') {
+    helpPanel.classList.add('hidden');
+    setMnav('code');
+    requestAnimationFrame(render);
+    return;
+  }
+  helpPanel.classList.remove('hidden');
+  const tab = document.querySelector('.tab[data-tab="' + act + '"]');
+  if (tab) tab.click();
+  setMnav(act);
+  requestAnimationFrame(render);
+});
+
+const helpClose = document.getElementById('helpClose');
+if (helpClose) helpClose.addEventListener('click', function() {
+  helpPanel.classList.add('hidden');
+  setMnav('code');
+  requestAnimationFrame(render);
+});
+
 
 const RE = /(\([^)]*\))|(^%[^\n]*)|(\bN\d+\b)|(\bG\d+(?:\.\d+)?\b)|(\bM\d+(?:\.\d+)?\b)|(#[0-9]+|#\[)|(\b(?:IF|THEN|GOTO|WHILE|DO\d?|END\d?|G65|M98|M99|CALL|EQ|NE|GT|GE|LT|LE|AND|OR|XOR|MOD|SIN|COS|TAN|ASIN|ACOS|ATAN|SQRT|ABS|ROUND|FIX|FUP|LN|EXP|BIN|BCD|DPRNT|POPEN|PCLOS|SETVN|BPRNT)\b)|(\b[0-9]+(?:\.[0-9]+)?\b)/gm;
 
@@ -489,7 +1099,9 @@ const SNIPPETS = {
 document.querySelectorAll('.snipbtn').forEach(function(btn){
   btn.addEventListener('click', function(){
     const key = btn.getAttribute('data-snip');
-    if (SNIPPETS[key]) insertText(SNIPPETS[key]);
+    if (!SNIPPETS[key]) return;
+    insertText(SNIPPETS[key]);
+    if (window.innerWidth <= 960) { helpPanel.classList.add('hidden'); setMnav('code'); }
   });
 });
 
@@ -500,6 +1112,9 @@ document.querySelectorAll('.tab').forEach(function(tab){
     tab.classList.add('active');
     const pane = document.getElementById('pane-' + tab.getAttribute('data-tab'));
     if (pane) pane.classList.add('active');
+    const tn = tab.getAttribute('data-tab');
+    if (tn === 'templ' || tn === 'mine') setMnav(tn); else setMnav('vars');
+    try { tab.scrollIntoView({ inline: 'center', block: 'nearest' }); } catch (e) {}
   });
 });
 
@@ -619,6 +1234,7 @@ fileInput.addEventListener('change', function(){
 
 document.getElementById('btnHelp').addEventListener('click', function(){
   helpPanel.classList.toggle('hidden');
+  if (window.innerWidth <= 960) setMnav(helpPanel.classList.contains('hidden') ? 'code' : 'vars');
   requestAnimationFrame(render);
 });
 
@@ -635,6 +1251,12 @@ fname.addEventListener('input', scheduleSave);
   render();
   ta.focus();
   ta.setSelectionRange(0, 0);
+  renderTemplates();
+  renderMine();
+  if (window.matchMedia && window.matchMedia('(max-width: 960px)').matches) helpPanel.classList.add('hidden');
+  window.addEventListener('resize', function(){
+    if (window.innerWidth > 960) helpPanel.classList.remove('hidden');
+  });
 })();
 
 })();
